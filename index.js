@@ -40,3 +40,14 @@ console.log("Factorial de 5:", factorial(5));
 console.log("Factorial de 0:", factorial(0));
 console.log("Factorial de 3:", factorial(3));
 console.log("Factorial de 1:", factorial(1));
+
+// Función para calcular el exponente de un número
+function exponent(base, power) {
+    return base ** power;
+}
+
+// Ejemplos de uso
+console.log("2 elevado a 3:", exponent(2, 3));
+console.log("5 elevado a 2:", exponent(5, 2));
+console.log("10 elevado a 0:", exponent(10, 0));
+console.log("3 elevado a 4:", exponent(3, 4));
