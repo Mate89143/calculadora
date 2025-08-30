@@ -51,3 +51,14 @@ console.log("2 elevado a 3:", exponent(2, 3));
 console.log("5 elevado a 2:", exponent(5, 2));
 console.log("10 elevado a 0:", exponent(10, 0));
 console.log("3 elevado a 4:", exponent(3, 4));
+
+// Función para calcular la raíz cuadrada de un número
+function squareRoot(n) {
+    return Math.sqrt(n);
+}
+
+// Ejemplos de uso
+console.log("Raíz cuadrada de 9:", squareRoot(9));
+console.log("Raíz cuadrada de 16:", squareRoot(16));
+console.log("Raíz cuadrada de 2:", squareRoot(2));
+console.log("Raíz cuadrada de 25:", squareRoot(25));
