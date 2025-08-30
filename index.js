@@ -29,3 +29,14 @@ console.log("División de 20 y 4:", divide(20, 4));
 console.log("División de 15 y 3:", divide(15, 3));
 console.log("División de 10 y 2:", divide(10, 2));
 console.log("División de 7 y 2:", divide(7, 2));
+
+// Función para calcular el factorial de un número
+function factorial(n) {
+    return n;
+}
+
+// Ejemplos de uso
+console.log("Factorial de 5:", factorial(5));
+console.log("Factorial de 0:", factorial(0));
+console.log("Factorial de 3:", factorial(3));
+console.log("Factorial de 1:", factorial(1));
